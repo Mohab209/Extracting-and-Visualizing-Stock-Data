@@ -1,0 +1,9 @@
+yfinance
+pandas
+requests
+beautifulsoup4
+html5lib
+lxml
+matplotlib
+nbformat
+jupyter
